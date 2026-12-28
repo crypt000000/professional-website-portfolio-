@@ -16,12 +16,3 @@ contactButton.addEventListener('click', () => {
 contactDialogClose.addEventListener('click', () => {
     contactDialog.close();
 });
-
-// Opens the visitor's email app with their message filled in
-document.querySelector('#contact-form').addEventListener('submit', (event) => {
-    event.preventDefault();
-    const message = document.querySelector('#contact-message').value;
-    window.location.href = 'mailto:ggking801@gmail.com?subject=' +
-        encodeURIComponent('Message from your portfolio') +
-        '&body=' + encodeURIComponent(message);
-});

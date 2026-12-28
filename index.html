@@ -140,13 +140,15 @@ The job taught me reliability, attention to detail, and how to work as part of a
 
         <h2 class="section-title">Contact Me</h2>
 
-        <form class="input" id="contact-form">
+        <form class="input" id="contact-form" action="https://formspree.io/f/mjyrlble" method="POST">
             <div class="input">
-                <input type="text" id="contact-message" placeholder="Write your message" aria-label="Your message" required>
+                <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
                 <i class="fa-solid fa-envelope"></i>
             </div>
 
-            <button class="btn submit-btn" type="submit">Send Email</button>
+            <input type="text" name="message" placeholder="Your message" aria-label="Your message" required>
+
+            <button class="btn submit-btn" type="submit">Send Message</button>
         </form>
     </div>
    </section>
